@@ -1,0 +1,8 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-system-scope-and-context]]
+== System View
+
+=== System Architecture
+
+=== Software Systems Technical Context

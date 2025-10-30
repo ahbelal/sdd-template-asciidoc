@@ -1,0 +1,46 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-preface]]
+
+[discrete]
+== Document Sign Off
+
+[id=table-sign-off, options="header", stripes=odd,cols="^1,^1,^1,^1,^1"]
+|===
+| Name | Position | Contribution | Date Signed | Signature
+
+| 
+| ES Engineer
+| Author
+| 
+|
+
+|     
+| FPGA Engineer         
+| Reviewer    
+| 
+|
+
+|      
+| EA Department Manager 
+| Approver    
+| 
+|
+
+|===
+
+<<<
+
+[discrete]
+== Document Revision Notes
+
+[id=table-revision-notes, options="header", stripes=odd,cols="^1,^3,^2,^2"]
+|===
+| Revision | List of Changes | Revised By | Revision Date
+
+| AA
+| Initial Release
+|
+|
+
+|===

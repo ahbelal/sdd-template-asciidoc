@@ -1,0 +1,20 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-scope]]
+== Scope
+
+=== Identification
+
+=== Project Overview
+
+=== Document Overview
+The document is structure as follows:
+
+* *Chapter 1:* Scope
+* *Chapter 2:* References, Abbreviations, Acronyms & Definitions
+* *Chapter 3:* Constraints
+* *Chapter 4:* System View
+* *Chapter 5:* Solution Strategy
+* *Chapter 6:* Design Views
+* *Chapter 7:* Risks and Technical Debts
+* *Chapter 8:* Architectural Decision Records

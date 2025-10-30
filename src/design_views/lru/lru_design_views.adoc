@@ -1,0 +1,3 @@
+ifndef::imagesdir[:imagesdir: /images]
+
+=== [LRU Name] Design Views

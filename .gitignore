@@ -1,0 +1,12 @@
+outputs
+*.pdf
+*.html
+.vscode
+*.bkp
+.$*
+
+src/list_of_objects.adoc
+
+.asciidoctor/
+
+images/diag-plantuml-md5*

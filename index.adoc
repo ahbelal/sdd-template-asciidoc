@@ -1,0 +1,85 @@
+// header file for arc42-template,
+// including all help texts
+//
+// ====================================
+
+// Kroki server for local view of diagrams
+:kroki-server-url: http://localhost:1234/
+
+
+include::config/metadata.adoc[]
+
+= {doctitle}
+:doctype: book
+:title-page:
+:chapter-signifier:
+:toc: macro
+:lof-title: List of Figures
+:lot-title: List of Tables
+:toclevels: 3
+:toc-title: Table of Contents
+
+:stem: latexmath
+:!kroki-fetch-diagram:
+
+// :max-width: 50em
+:valign: middle
+
+// Resource directories
+:basedir: .
+:outdir: .
+:codedir: code
+:diagramsdir: diagrams	
+:imagesdir: images
+// :imagesoutdir: {imagesdir}/diagrams  // Generates diagrams in images/diagrams but html wont find it.
+
+// Formatting
+:source-highlighter: rouge
+:icons: font
+:xrefstyle: short
+
+// Variable initializations
+:figure-num: 1
+:table-num: 1
+
+toc::[]
+
+<<<<
+// Document Sign Off and Revision
+include::src/00_preface.adoc[]
+
+// numbering from here on
+:numbered:
+:sectnumlevels: 6   # number headings down to level 6
+
+<<<<
+// Introduction
+include::src/01_scope.adoc[]
+
+<<<<
+// Glossary
+include::src/02_glossary.adoc[]
+
+<<<<
+// Constraints
+include::src/03_constraints.adoc[]
+
+<<<<
+// System View
+include::src/04_system_view.adoc[]
+
+<<<<
+// Solution Strategy
+include::src/05_solution_strategy.adoc[]
+
+<<<<
+// Software/Firmware Design Views
+include::src/06_design_views.adoc[]
+
+<<<<
+// Risks and Technical Dept
+include::src/07_risks.adoc[]
+
+<<<<
+// Architectural Decision Records (ADR)
+include::src/08_adr.adoc[]

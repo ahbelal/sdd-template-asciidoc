@@ -1,0 +1,77 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-constraints]]
+== Constraints
+
+=== Technical Constrains
+
+:tcid: 0
+
+[id=Table-tech-constraints, options="header", stripes=odd,cols="^1,^3,<8"]
+.List of Technical Constraints
+|===
+
+^| ID ^| Constraint ^| Background/Motivation
+
+3+^| *_Software/Firmware Constraints_*
+
+| TC{counter:tcid}
+| 
+| 
+
+3+^| *_Hardware Constraints_*
+
+| TC{counter:tcid}
+| 
+| 
+
+|===
+
+=== Organizational Constraints
+
+:ocid: 0
+
+[id=Table-org-constraints, options="header", stripes=odd,cols="^1,^3,<8"]
+.List of Organizational Constraints
+|===
+
+^| ID ^| Constraint ^| Background/Motivation
+
+| OC{counter:ocid}
+| 
+| 
+
+|===
+
+
+=== Regulatory Constraints
+
+:rcid: 0
+
+[id=Table-reg-constraints, options="header", stripes=odd,cols="^1,^3,<8"]
+.List of Organizational Constraints
+|===
+
+^| ID ^| Constraint ^| Background/Motivation
+
+| RC{counter:rcid}
+| 
+| 
+
+|===
+
+=== Conventions
+
+:cid: 0
+
+[id=Table-conventions, options="header", stripes=odd,cols="^1,^3,<8"]
+.List of Conventions to be Followed
+|===
+
+^| ID ^| Convention ^| Background/Motivation
+
+| C{counter:cid}
+| 
+| 
+
+|===

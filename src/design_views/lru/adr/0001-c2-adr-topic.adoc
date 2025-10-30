@@ -1,0 +1,12 @@
+= ADR xxxx-c2: ADR Topic
+
+== Authors, Document Date
+Name Surname, xx/xx/xxxx
+
+== Status
+
+== Context
+
+== Decision
+
+== Consequences

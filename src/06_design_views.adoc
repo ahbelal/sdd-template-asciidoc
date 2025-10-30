@@ -1,0 +1,15 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-design-views]]
+== Design Views
+
+// Create folders as needed and include them here with this structure:
+// src
+// - design_views
+// -- lru
+// --- adr
+// --- diagrams
+// --- images
+// --- lru_design_views.adoc
+
+// include::design_views/lru/lru_design_views.adoc[]

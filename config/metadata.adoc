@@ -1,0 +1,9 @@
+:doc-title: Software Design Description
+:project: [Project Name]
+:doc-number: XXXXXXXX-XX
+:doc-rev: AA
+:revdate: 01/01/2025 
+:trademark: © Strategic Systems Trading Co., Ltd. (STIRA)
+:legal-notice: 2025 – All rights reserved. Reproduction of this document is prohibited. The reproduction, distribution, and utilization of this document as well as the communication of its contents to others without explicit authorization is prohibited. Offenders will be held liable for the payment damages. All rights reserved in the event of the grant of a patent, utility model or design. 
+:doc-security: CONFIDENTIAL
+:doctitle: {doc-title}: {project}

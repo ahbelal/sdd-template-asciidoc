@@ -1,0 +1,62 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-glossary]]
+== References, Abbreviations, Acronyms & Definitions
+
+=== Applicable & Reference Documents
+
+:noid: 0
+
+[id=table-reference-documents, cols="^1,^3,<10" options="header", stripes=odd]
+|===
+^| No. ^| Document Number ^| Document Description
+
+| {counter:noid}
+| 
+|
+
+|===
+
+=== Abbreviations, Acronyms & Definitions
+
+==== Acronyms
+
+:noid: 0
+
+[id=table-acronyms, cols="^1,^3,<10" options="header", stripes=odd]
+|===
+^| No. ^| Acronyms ^| Meaning
+
+| {counter:noid}
+| 
+| 
+
+|===
+
+==== Abbreviations
+
+:noid: 0
+
+[id=table-abbreviations, cols="^1,^3,<10" options="header", stripes=odd]
+|===
+^| No. ^| Abbreviations ^| Meaning
+
+| {counter:noid}
+|
+|
+
+|===
+
+==== Definitions
+
+:noid: 0
+
+[id=table-definitions, cols="^1,^3,<10" options="header", stripes=odd]
+|===
+^| No. ^| Definition ^| Meaning
+
+| {counter:noid}
+| 
+| 
+
+|===

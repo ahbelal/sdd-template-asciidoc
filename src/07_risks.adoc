@@ -1,0 +1,49 @@
+ifndef::imagesdir[:imagesdir: ../images]
+
+[[section-technical-risks]]
+== Risks and Technical Debts
+
+=== Identified Risks
+
+:rid: 0
+
+[id=Table-risks, options="header", stripes=odd, cols="1,5,2,2,5a"]
+.List of Risks
+|===
+| ID | Description | Impact | Likelihood | Mitigation
+
+// Duplicate and uncomment for new items
+| R{counter:rid}
+|
+|
+|
+|
+*
+
+|===
+
+=== Technical Debt
+
+:tdid: 0
+
+[id=Table-tech-debts, options="header", stripes=odd, cols="1,5,2,2,5a"]
+.List of Technical Debts
+|===
+| ID | Description | Impact | Cause | Planned Resolution
+
+// Duplicate and uncomment for new items
+| TD{counter:tdid}
+| 
+| 
+| 
+| 
+*
+
+|===
+
+=== Assessment Summary
+
+* *Overall Risk Level:* 
+* *Technical Debt Trend:* 
+* *Action Items:*
+

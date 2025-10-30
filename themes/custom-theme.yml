@@ -1,0 +1,212 @@
+extends: default-with-font-fallbacks
+
+colors:
+  primary: "#f7b136"
+  secondary: "#3c4440"
+  accent: "#54645b"
+
+font:
+  catalog:
+    merge: true
+    Calibri:
+      normal: calibri/calibri-regular.ttf
+      bold: calibri/calibri-bold.ttf
+      italic: calibri/calibri-italic.ttf
+      bold_italic: calibri/calibri-bold-italic.ttf
+    fallback_fonts:
+      - NotoSans
+      - Helvetica
+
+base:
+  font-family: Calibri
+
+title-page:
+  text-align: center
+  background-image: none
+  logo:
+    align: center    
+    top: 10%
+    image: images/preface/stira-logo.png
+    width: 55%
+    margin-bottom: 60
+  title:
+    font-size: 36
+    font-style: bold
+    font-color: #42473f
+    top: 30%
+    margin-top: 10
+    margin-bottom: 10
+  project:
+    align: center
+    font-size: 18
+    font-style: bold_italic
+    italic: true
+    margin-bottom: 50
+  doc-number:
+    align: center
+    font-size: 16
+    font-color: #55605b
+    text-transform: uppercase
+    margin-bottom: 10
+  revdate:
+    align: center
+    font-size: 16
+    font-color: #55605b
+    text-transform: uppercase
+    margin-bottom: 60
+  trademark:
+    align: center
+    font-size: 10
+    margin-bottom: 1
+  legal-notice:
+    align: center
+    font-size: 10
+    margin-bottom: 23
+  doc-security:
+    align: center
+    font-size: 16
+    font-color: #55605b
+    text-transform: uppercase
+    margin-bottom: 30
+
+page:
+  size: A4
+  margin: [1.150in, 0.979in, 1.150in, 0.979in]
+  background-image: ../images/preface/line.svg
+  font-family: Calibri
+  margin-inner: 0.0in
+  margin-outer: 0.0in
+
+toc:
+  font-color: #000000
+  margin-top: 5
+
+role:
+  list_of_objects_entry:
+    line-height: 0.5
+    font_size: 11
+    font_color: '#000000'    # Using your orange color to make it obvious
+    margin-top: 5
+
+header:
+  height: 1.85in
+  line-height: 1.2
+  font-size: 10
+  font-color: #54615a
+  text-transform: uppercase
+  padding: [0, 2, 0, 2]
+
+  recto: &shared_header
+    left:
+      content: |
+        {doc-title} +
+        {project}
+    right:
+      content: |
+        image:../images/preface/stira-logo-no-text.png[pdfwidth=25%]
+  verso: *shared_header
+
+footer:
+  height: 0.85in
+  line-height: 1.2
+  font-size: 10
+  font-color: #54615a
+  border-width: 0.00
+  padding: [4, 2, 2, 2]
+
+  recto: &shared_footer
+    left:
+      content: |
+        {doc-number} REV {doc-rev} +
+        {doc-security}
+    center:
+      content: |
+       {revdate}
+    right:
+      content: |
+       Page {page-number} of {page-count} +
+       Copyright © Strategic Systems Trading Co., Ltd. (STIRA), All rights reserved
+  verso:  *shared_footer
+
+heading:
+  h2:
+    text-transform: uppercase
+    font_style: bold
+    font-size: 12
+    font-color: #f7b136
+    margin-top: 1.7
+    margin-bottom: 0.0
+    padding: [3, 2, 9, 2]
+    # border-width: 2pt
+    # border-color: #3c4440
+  h3:
+    text-transform: uppercase
+    font_style: bold
+    font-size: 11
+    font-color: #f7b136
+    margin-top: 0.0
+    margin-bottom: 0.0
+    padding: [3, 2, 9, 2]
+    # border-width: 2pt
+    # border-color: #54645b
+  h4:
+    text-transform: uppercase
+    font_style: bold
+    font-size: 10
+    font-color: #42473f
+    margin-top: 0.0
+    margin-bottom: 0.0
+    padding: [3, 2, 9, 2]
+    # border-width: 2pt
+    # border-color: #93a49b
+  h5:
+    text-transform: uppercase
+    font_style: bold
+    font-size: 10
+    font-color: #3c4544
+    margin-top: 0.0
+    margin-bottom: 0.0
+    padding: [3, 2, 9, 2]
+    # border-width: 2pt
+    # border-color: #dce4dc
+  h6:
+    text-transform: uppercase
+    font_style: normal
+    font-size: 10
+    font-color: #3c4544
+    margin-top: 0
+    margin-bottom: 0.0
+    padding: [3, 2, 9, 2]
+
+section:
+  indent: [0.25, 0.25]
+
+table:
+  align: center
+  width: 100%
+  background-color: transparent       # table body background default
+  border-color: #54605a
+  border-width: 0.5
+
+  head:
+    align: center     # centers text horizontally
+    background-color: #54605a         # gray header background
+    font-color: #f7b136 
+    font-style: bold
+    border-bottom-width: 0.5
+    border-bottom-color: #54605a
+  
+  body:
+    font-size: 10
+    stripe-background-color: #dae0dc  # alternating row color
+
+caption:
+  font-color: #f7b136       # caption text color
+  font-size: 10             # caption font size
+  font-style: bold          # normal, bold, italic
+  align: center               # left, center, right
+  margin-top: 5             # space above caption (pt)
+  margin-bottom: 5          # space below caption
+
+example:
+  padding: [0, 2, 0, 2]
